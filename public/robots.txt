@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://axl-consulting.vercel.app/sitemap.xml
